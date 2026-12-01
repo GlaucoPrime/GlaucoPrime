@@ -95,11 +95,11 @@
 <!--START_SECTION:latest-->
 <div align="center">
 
-### [quantum-break](https://github.com/GlaucoPrime/quantum-break)
+### [Cancelamento_Clientes](https://github.com/GlaucoPrime/Cancelamento_Clientes)
 
 Sem descrição.
 
-`TypeScript` · ⭐ 0 · 🍴 0 · criado em 2026-11-20
+`Jupyter Notebook` · ⭐ 0 · 🍴 0 · criado em 2026-12-01
 
 </div>
 <!--END_SECTION:latest-->
