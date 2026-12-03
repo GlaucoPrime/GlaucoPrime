@@ -95,11 +95,11 @@
 <!--START_SECTION:latest-->
 <div align="center">
 
-### [assistent_ai_gamer1](https://github.com/GlaucoPrime/assistent_ai_gamer1)
+### [Cancelamento_Clientes](https://github.com/GlaucoPrime/Cancelamento_Clientes)
 
 Sem descrição.
 
-`CSS` · ⭐ 0 · 🍴 0 · criado em 2026-12-01
+`Jupyter Notebook` · ⭐ 0 · 🍴 0 · criado em 2026-12-03
 
 </div>
 <!--END_SECTION:latest-->
