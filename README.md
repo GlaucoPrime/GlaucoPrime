@@ -95,11 +95,11 @@
 <!--START_SECTION:latest-->
 <div align="center">
 
-### [Cancelamento_Clientes](https://github.com/GlaucoPrime/Cancelamento_Clientes)
+### [Quantum-Lab](https://github.com/GlaucoPrime/Quantum-Lab)
 
 Sem descrição.
 
-`Jupyter Notebook` · ⭐ 0 · 🍴 0 · criado em 2026-12-03
+`Python` · ⭐ 0 · 🍴 0 · criado em 2026-12-11
 
 </div>
 <!--END_SECTION:latest-->
